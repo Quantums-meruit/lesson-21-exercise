@@ -1,0 +1,15 @@
+{
+  "name": "lesson-21-exercise",
+  "version": "1.0.0",
+  "description": "Lesson 21 mini-ODM, Mongoose, and SQLite exercise",
+  "main": "lesson-21-exercise.js",
+  "scripts": {
+    "start": "node lesson-21-exercise.js",
+    "test": "node lesson-21-exercise.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "mongoose": "^9.13.1"
+  }
+}
